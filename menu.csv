@@ -5995,9 +5995,11 @@ guiHints/headphonesSnapshotWide;"This mode is intended strictly for listening to
 In addition to toggling this mode on and off, you can also apply stereo widening to the game audio, while enhanced positioning remains enabled. Stereo widening can provide a more natural and detailed experience from game audio. Choose the preset that best suits your headphones and audio drivers.";"This mode is intended strictly for listening to the game with stereo headphones. Important sounds receive more precise horizontal and vertical positioning. These are sounds from ground vehicle engines, aircraft, all weapons, and some explosions. Please note that all third-party game audio enhancement drivers, such as Windows Sonic, Dolby Atmos, DTS Headphone:X, and any virtual 5.1/7.1 systems must be disabled.
 
 In addition to toggling this mode on and off, you can also apply stereo widening to the game audio, while enhanced positioning remains enabled. Stereo widening can provide a more natural and detailed experience from game audio. Choose the preset that best suits your headphones and audio drivers.";same;;;
-guiHints/headphonesSnapshotWideSoundModsWarning;Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it;"Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it.
+guiHints/headphonesSnapshotWideSoundModsWarning;"Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it.
 
-Please note that in infantry events, the Headphones sound mode is forced on for the duration of the infantry beta testing";nice;;;
+Please note that in infantry events, the Headphones sound mode is forced on for the duration of the infantry beta testing";"Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it.
+
+Please note that in infantry events, the Headphones sound mode is forced on for the duration of the infantry beta testing";same;;;
 options/headphones_1;Panorama expansion 1;Panorama expansion 1;same;;;
 options/headphones_2;Panorama expansion 2;Panorama expansion 2;same;;;
 options/headphones_3;Panorama expansion 3;Panorama expansion 3;same;;;
