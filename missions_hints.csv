@@ -1781,14 +1781,14 @@ hints/tutorial_karantan_find_cover;;Find cover from enemy fire and repair damage
 hints/tutorial_karantan_weak_spots;;When shooting at well-armored enemies, try to aim at weakly protected places. The ballistic marker will show the probability of penetration at the point of impact of your projectile in the corresponding color: Red – low penetration probability. Green – high.;nice;;;
 hints/tutorial_karantan_cover;;First you need to get out of the shelling by hiding behind cover.;nice;;;
 hints/tank_football_how_to_play;Use {{ID_TANK_FOOTBALL_SHOOT}} to hit the ball and {{ID_TANK_FOOTBALL_JUMP}} to jump up to catch a flying ball;Use {{ID_TANK_FOOTBALL_SHOOT}} to hit the ball and {{ID_TANK_FOOTBALL_JUMP}} to jump up to catch a flying ball;same;;;
-hud_tutorial_fighter_initial_controls_elevator_max;;Use {{elevator=max}} to ascend.;nice;;;
-hud_tutorial_fighter_initial_controls_elevator_min;;Use {{elevator=min}} to descend.;nice;;;
-hud_tutorial_fighter_initial_controls_ailerons_min;;Use {{ailerons=min}} to lurch your aircraft to the left.;nice;;;
-hud_tutorial_fighter_initial_controls_ailerons_max;;Use {{ailerons=max}} to lurch your aircraft to the right.;nice;;;
-hud_tutorial_fighter_initial_controls_mouse_aim;;Use {{mouse_aim_x+mouse_aim_y}} to control the aircraft.;nice;;;
-hud_tutorial_fighter_initial_controls_throttle_max;;Use {{throttle=max}} to increase engine power and get more speed.;nice;;;
-hud_tutorial_fighter_initial_controls_throttle_min;;Use {{throttle=min}} to decrease engine power and slow down.;nice;;;
-hud_tutorial_fighter_initial_controls_fire;;Use {{ID_FIRE_MGUNS}} to fire at the enemy aircraft.;nice;;;
+hud_tutorial_fighter_initial_controls_elevator_max;Use {{elevator=max}} to ascend.;Use {{elevator=max}} to ascend.;same;;;
+hud_tutorial_fighter_initial_controls_elevator_min;Use {{elevator=min}} to descend.;Use {{elevator=min}} to descend.;same;;;
+hud_tutorial_fighter_initial_controls_ailerons_min;Use {{ailerons=min}} to lurch your aircraft to the left.;Use {{ailerons=min}} to lurch your aircraft to the left.;same;;;
+hud_tutorial_fighter_initial_controls_ailerons_max;Use {{ailerons=max}} to lurch your aircraft to the right.;Use {{ailerons=max}} to lurch your aircraft to the right.;same;;;
+hud_tutorial_fighter_initial_controls_mouse_aim;Use {{mouse_aim_x+mouse_aim_y}} to control the aircraft.;Use {{mouse_aim_x+mouse_aim_y}} to control the aircraft.;same;;;
+hud_tutorial_fighter_initial_controls_throttle_max;Use {{throttle=max}} to increase engine power and get more speed.;Use {{throttle=max}} to increase engine power and get more speed.;same;;;
+hud_tutorial_fighter_initial_controls_throttle_min;Use {{throttle=min}} to decrease engine power and slow down.;Use {{throttle=min}} to decrease engine power and slow down.;same;;;
+hud_tutorial_fighter_initial_controls_fire;Use {{ID_FIRE_MGUNS}} to fire at the enemy aircraft.;Use {{ID_FIRE_MGUNS}} to fire at the enemy aircraft.;same;;;
 hints/naval_biathlon_targets;Destroy designated targets to gain the ability to boost your speed by pressing {{ID_EVENT_ACTION}};Destroy designated targets to gain the ability to boost your speed by pressing {{ID_EVENT_ACTION}};same;;;
 hints/tank_biathlon_pillars;Try to avoid colliding with pillars: the impact will slow down your vehicle.;Try to avoid colliding with pillars: the impact will slow down your vehicle.;same;;;
 hints/tutorialDestr_welcome;Welcome to the quick guide to warship controls.;Welcome to the quick guide to warship controls.;same;;;
@@ -2020,6 +2020,8 @@ hints/aircraft_aam_sarh/start3;"The radar indicator is displayed in the right pa
 Press {shortcut} to continue";"The radar indicator is displayed in the right part of the screen and it shows a detected and selected target as a horizontal line surrounded with two brackets
 Press {shortcut} to continue";same;;;
 hints/aircraft_aam_sarh/check_radar;Press {shortcut} to enable the radar indicator. You can use settings to enable the aircraft radar automatically at the start of a mission;Press {shortcut} to enable the radar indicator. You can use settings to enable the aircraft radar automatically at the start of a mission;same;;;
+hints/aircraft_aam_sarh/check_radar_menu;Press {shortcut} to open the multi-function menu to enable the radar indicator. You can use settings to enable the aircraft radar automatically at the start of a mission;Press {shortcut} to open the multi-function menu to enable the radar indicator. You can use settings to enable the aircraft radar automatically at the start of a mission;same;;;
+hints/aircraft_aam_sarh/check_radar_menu_choose;To enable the radar indicator, use 'Switch Radar/IRST search on/off' in 'Radar/IRST' section;To enable the radar indicator, use 'Switch Radar/IRST search on/off' in 'Radar/IRST' section;same;;;
 hints/aircraft_aam_sarh/activation_rocket;Press {shortcut} to capture the chosen target;Press {shortcut} to capture the chosen target;same;;;
 hints/aircraft_aam_sarh/rocket_start1;The target is captured and is being followed by the aircraft radar and the missile homing head;The target is captured and is being followed by the aircraft radar and the missile homing head;same;;;
 hints/aircraft_atgm_laser/start1;"The use of missiles with semi-active laser homing head
@@ -2144,6 +2146,76 @@ Press {shortcut} to continue";"Align the aircraft's course to the target
 Press {shortcut} to continue";same;;;
 hints/aircraft_atgm_laser_fixed_beam/hold_on_target1;To adjust the alignment of the laser beam, the direction of the carrier aircraft's flight is used;To adjust the alignment of the laser beam, the direction of the carrier aircraft's flight is used;same;;;
 hints/aircraft_atgm_laser_fixed_beam/hold_on_target2;Keep the circle on the target with the aircraft's heading until the missile hits;Keep the circle on the target with the aircraft's heading until the missile hits;same;;;
+hints/aircraft_arm_phi0_tft/start1;"Use of guided missiles with a passive radar homing head
+Press {shortcut} to continue";"Use of guided missiles with a passive radar homing head
+Press {shortcut} to continue";same;;;
+hints/aircraft_arm_phi0_tft/start2;"Missiles with a passive radar homing head home in on emissions from various SAM and AA radars within a certain frequency band (or set of bands)
+The frequency bands the missile's homing head can detect are listed on the missile's info card
+Press {shortcut} to continue";"Missiles with a passive radar homing head home in on emissions from various SAM and AA radars within a certain frequency band (or set of bands)
+The frequency bands the missile's homing head can detect are listed on the missile's info card
+Press {shortcut} to continue";same;;;
+hints/aircraft_arm_phi0_tft/aim_activate;Press {shortcut} to activate the missile's homing head;Press {shortcut} to activate the missile's homing head;same;;;
+hints/aircraft_arm_phi0_tft/aim_activate_info;Lock on to the target ahead of you by aiming the missile's homing head (the central square) at it;Lock on to the target ahead of you by aiming the missile's homing head (the central square) at it;same;;;
+hints/aircraft_arm_phi0_tft/aim_activate_done;"If the central square stops blinking, locks onto the target, and an abbreviated SAM designation appears above it, the target is locked and the missile can be launched
+Press {shortcut} to continue";"If the central square stops blinking, locks onto the target, and an abbreviated SAM designation appears above it, the target is locked and the missile can be launched
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_arh/start01;"The use of anti-ship missiles with inertial guidance and an active radar seeker
+Press {shortcut} to continue";"The use of anti-ship missiles with inertial guidance and an active radar seeker
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_arh/start02;"During the cruise phase the missile flies autonomously on inertial navigation data at an extremely low altitude over the water, and the active radar seeker activates only close to the target
+Press {shortcut} to continue";"During the cruise phase the missile flies autonomously on inertial navigation data at an extremely low altitude over the water, and the active radar seeker activates only close to the target
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_arh/select_radar_mode;"Switch the onboard radar to the 'TWS SEA'
+Press {shortcut} to change the radar mode";"Switch the onboard radar to the 'TWS SEA'
+Press {shortcut} to change the radar mode";same;;;
+hints/aircraft_asm_arh/select_radar_mode_aim;After switching the radar to 'TWS SEA' mode, aim at the target and keep it within the radar's field of view until the lock is complete;After switching the radar to 'TWS SEA' mode, aim at the target and keep it within the radar's field of view until the lock is complete;same;;;
+hints/aircraft_asm_arh/select_radar_mode_change;"The current radar mode is shown at the top of the radar scope display. To use the missile, use the onboard radar to the 'Track-While-Scan Sea' mode - 'TWS SEA'
+Press {shortcut} to continue";"The current radar mode is shown at the top of the radar scope display. To use the missile, use the onboard radar to the 'Track-While-Scan Sea' mode - 'TWS SEA'
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_arh/radar_lock_done;"Radar contact with the target is stable - the radar in 'TWS SEA' mode is tracking the target. You can launch the missile
+Press {shortcut} to continue";"Radar contact with the target is stable - the radar in 'TWS SEA' mode is tracking the target. You can launch the missile
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_arh/launched;The missile has been launched and homes autonomously: there is no need to keep tracking or illuminating the target. You can immediately maneuver away from the range of the ship's air defenses;The missile has been launched and homes autonomously: there is no need to keep tracking or illuminating the target. You can immediately maneuver away from the range of the ship's air defenses;same;;;
+hints/aircraft_asm_arh/missile_flight_view;"The missile takes a while to reach the target
+Press {shortcut} to watch the missile's flight from an external view";"The missile takes a while to reach the target
+Press {shortcut} to watch the missile's flight from an external view";same;;;
+hints/aircraft_asm_arh/spi_menu1;"Switch the onboard radar to the 'TWS SEA'
+Press {shortcut} to open the multi-function menu";"Switch the onboard radar to the 'TWS SEA'
+Press {shortcut} to open the multi-function menu";same;;;
+hints/aircraft_asm_arh/menu_choose_radar_switch;"Switch radar to the 'TWS SEA'
+To make it, use 'Change Radar/IRST mode' in 'Radar/IRST' section";"Switch radar to the 'TWS SEA'
+To make it, use 'Change Radar/IRST mode' in 'Radar/IRST' section";same;;;
+hints/aircraft_asm_search/start01;"The use of anti-ship missiles with inertial guidance and an active radar seeker, launched using the onboard radar in sea-target search mode
+Press {shortcut} to continue";"The use of anti-ship missiles with inertial guidance and an active radar seeker, launched using the onboard radar in sea-target search mode
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_search/start02;"In 'SRC SEA' ('Search SEA') mode the radar does not track the target automatically - after detection you must lock the target manually
+Press {shortcut} to continue";"In 'SRC SEA' ('Search SEA') mode the radar does not track the target automatically - after detection you must lock the target manually
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_search/select_radar_mode;"Switch the onboard radar to the 'SRC SEA' mode
+Press {shortcut} to change the radar mode";"Switch the onboard radar to the 'SRC SEA' mode
+Press {shortcut} to change the radar mode";same;;;
+hints/aircraft_asm_search/spi_menu1;"Switch the onboard radar to the 'SRC SEA'
+Press {shortcut} to open the multi-function menu";"Switch the onboard radar to the 'SRC SEA'
+Press {shortcut} to open the multi-function menu";same;;;
+hints/aircraft_asm_search/select_radar_mode_aim;After switching the radar to the 'SRC SEA' mode, aim at the target and wait for the radar to detect it;After switching the radar to the 'SRC SEA' mode, aim at the target and wait for the radar to detect it;same;;;
+hints/aircraft_asm_search/select_radar_mode_change;"The current radar mode is shown at the top of the radar scope display. To use the missile, switch the onboard radar to the 'Sea Search' mode - 'SRC SEA'
+Press {shortcut} to continue";"The current radar mode is shown at the top of the radar scope display. To use the missile, switch the onboard radar to the 'Sea Search' mode - 'SRC SEA'
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_search/target_lock;The target has been detected by the radar but is not locked yet. Press {shortcut} to lock the target;The target has been detected by the radar but is not locked yet. Press {shortcut} to lock the target;same;;;
+hints/aircraft_asm_search/spi_menu2;"The target has been detected by the radar but is not locked yet
+Press {shortcut} to open the multi-function menu";"The target has been detected by the radar but is not locked yet
+Press {shortcut} to open the multi-function menu";same;;;
+hints/aircraft_asm_search/menu_choose_radar_switch;"Switch radar to the 'SRC SEA'
+To make it, use 'Change Radar/IRST mode' in 'Radar/IRST' section";"Switch radar to the 'SRC SEA'
+To make it, use 'Change Radar/IRST mode' in 'Radar/IRST' section";same;;;
+hints/aircraft_asm_search/menu_choose_lock_target;Lock the target. Choose 'Lock Radar/IRST on target' in 'Radar / IRST';Lock the target. Choose 'Lock Radar/IRST on target' in 'Radar / IRST';same;;;
+hints/aircraft_asm_search/radar_lock_done;"The target has been locked by the radar in the 'SRC SEA' mode. You can launch the missile
+Press {shortcut} to continue";"The target has been locked by the radar in the 'SRC SEA' mode. You can launch the missile
+Press {shortcut} to continue";same;;;
+hints/aircraft_asm_search/launched;The missile has been launched and homes autonomously: there is no need to keep tracking or illuminating the target. You can immediately maneuver away from the range of the ship's air defenses;The missile has been launched and homes autonomously: there is no need to keep tracking or illuminating the target. You can immediately maneuver away from the range of the ship's air defenses;same;;;
+hints/aircraft_asm_search/missile_flight_view;"The missile takes a while to reach the target
+Press {shortcut} to watch the missile's flight from an external view";"The missile takes a while to reach the target
+Press {shortcut} to watch the missile's flight from an external view";same;;;
 hints/aircraft_guided_bombs_gnss/start;"Use of guided bombs with satellite targeting
 These bombs use a designated marker on the surface for targeting before being dropped
 Press {shortcut} to continue";"Use of guided bombs with satellite targeting
@@ -2466,6 +2538,7 @@ hints/return_spawn_score_partial_exit_zone;In this case, the spawn points will b
 hints/return_spawn_score_full_exit_zone;In this case, the spawn points will be fully returned to you;In this case, the spawn points will be fully returned to you;same;;;
 hints/bullet_hell/guns_only;Guns only! No secondary weapons allowed in this mode;Guns only! No secondary weapons allowed in this mode;same;;;
 MISSION_HINTS_LANG_KEEP_IT_ALWAYS_FIRST;;;same;;;
+hints/showroom_map_teleport;Click to move to this position;Click to move to this position;same;;;
 hints/drone_orbit_mode_controls;Use {pitch} to change altitude and {roll} to change direction and orbit radius;Use {pitch} to change altitude and {roll} to change direction and orbit radius;same;;;
 hud_tutorial_ship_damage_1;The number of effective hits — the shell penetrated the armor and caused damage to the crew;The number of effective hits — the shell penetrated the armor and caused damage to the crew;same;;;
 hud_tutorial_ship_damage_2;Enemy crew losses during the shelling;Enemy crew losses during the shelling;same;;;

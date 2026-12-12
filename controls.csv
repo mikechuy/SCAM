@@ -373,6 +373,7 @@ hotkeys/ID_HELI_GUNNER_NIGHT_VISION;Switch NVD mode;Switch NVD mode;same;;;
 hotkeys/ID_PLANE_NIGHT_VISION;Switch NVD mode;Switch NVD mode;same;;;
 hotkeys/ID_NEXT_BULLET_TYPE;Next shell type;Next shell type;same;;;
 hotkeys/ID_SHIP_NEXT_BULLET_TYPE;Next shell type;Next shell type;same;;;
+hotkeys/ID_SUBMARINE_NEXT_BULLET_TYPE;Next shell type;Next shell type;same;;;
 hotkeys/ID_SHIP_SELECTWEAPON_WHEEL_MENU;Weapon selection menu;Weapon selection menu;same;;;
 controls/no_external_ful_tanks_left;;No external fuel tanks;nice;;;
 hotkeys/ID_HELICOPTER_MODE_HEADER;Controls mode;Controls mode;same;;;
@@ -495,6 +496,7 @@ hotkeys/ID_SUBMARINE_FIRE_HEADER;Weaponry;Weaponry;same;;;
 hotkeys/ID_SUBMARINE_VIEW_HEADER;Camera control;Camera control;same;;;
 hotkeys/ID_SUBMARINE_OTHER_HEADER;Miscellaneous;Miscellaneous;same;;;
 hotkeys/ID_SUBMARINE_OPERATIONS_HEADER;Quick settings;Quick settings;same;;;
+hotkeys/ID_SENSORS_SUBMARINE_HEADER;Sensors control;Sensors control;same;;;
 controls/submarine_main_engine;Submarine main engine;Submarine main engine;same;;;
 hotkeys/submarine_main_engine;Submarine main engine;Submarine main engine;same;;;
 hotkeys/submarine_main_engine_rangeSet;Stop main engine;Stop main engine;same;;;
@@ -517,7 +519,8 @@ hotkeys/submarine_depth_rangeMax;Decrease depth;Decrease depth;same;;;
 hotkeys/submarine_depth_rangeDec;Increase depth;Increase depth;same;;;
 hotkeys/submarine_depth_rangeInc;Decrease depth;Decrease depth;same;;;
 hotkeys/ID_SUBMARINE_FULL_STOP;All Stop;All Stop;same;;;
-hotkeys/ID_TOGGLE_VIEW_SUBMARINE;Toggle View (submarine / torpedo);Toggle View (submarine / torpedo);same;;;
+hotkeys/ID_TOGGLE_VIEW_SUBMARINE;Aim mode;Aim mode;same;;;
+hotkeys/ID_NEXT_VIEW_SUBMARINE;Toggle View;Toggle View;same;;;
 hotkeys/ID_SUBMARINE_WEAPON_TORPEDOES;Launch torpedoes;Launch torpedoes;same;;;
 hotkeys/ID_SUBMARINE_SWITCH_ACTIVE_SONAR;Toggle submarine active sonar;Toggle submarine active sonar;same;;;
 hotkeys/ID_SUBMARINE_WEAPON_TOGGLE_ACTIVE_SENSOR;Toggle torpedo active sonar;Toggle torpedo active sonar;same;;;
@@ -551,6 +554,10 @@ hotkeys/submarine_mouse_aim_y;Submarine aiming (Y-axis);Submarine aiming (Y-axis
 hotkeys/submarine_mouse_aim_y_rangeMin;Lower aim;Lower aim;same;;;
 hotkeys/submarine_mouse_aim_y_rangeMax;Raise aim;Raise aim;same;;;
 hotkeys/ID_SUBMARINE_KILLSTREAK_WHEEL_MENU;Event selection menu;Event selection menu;same;;;
+hotkeys/ID_SUBMARINE_ACTION_BAR_ITEM_1;Select the first type of shells;Select the first type of shells;same;;;
+hotkeys/ID_SUBMARINE_ACTION_BAR_ITEM_2;Select the second type of shells;Select the second type of shells;same;;;
+hotkeys/ID_SUBMARINE_ACTION_BAR_ITEM_3;Select the third type of shells;Select the third type of shells;same;;;
+hotkeys/ID_SUBMARINE_ACTION_BAR_ITEM_4;Select the fourth type of shells;Select the fourth type of shells;same;;;
 hotkeys/ID_SUBMARINE_ACTION_BAR_ITEM_6;Extinguish fire;Extinguish fire;same;;;
 hotkeys/ID_SUBMARINE_ACTION_BAR_ITEM_11;Repair;Repair;same;;;
 hotkeys/ID_SUBMARINE_REPAIR_BREACHES;Repair breaches;Repair breaches;same;;;
@@ -840,6 +847,7 @@ hotkeys/ID_TOGGLE_VIEW;Toggle View;Toggle View;same;;;
 hotkeys/ID_TOGGLE_VIEW_GM;Sniper mode;Sniper mode;same;;;
 hotkeys/ID_ENABLE_GUN_STABILIZER_GM;Stabilizer mode;Stabilizer mode;same;;;
 hotkeys/ID_TOGGLE_VIEW_SHIP;Aim mode;Aim mode;same;;;
+hotkeys/ID_NEXT_VIEW_SHIP;Toggle View;Toggle View;same;;;
 hotkeys/ID_TOGGLE_GM_CROSSHAIR_LIGHTING;Crosshair lighting;Crosshair lighting;same;;;
 hotkeys/ID_RELOAD_USER_SIGHT_GM;Reload custom sight;Reload custom sight;same;;;
 hotkeys/ID_GEAR;Toggle Gear;Toggle Gear;same;;;
@@ -966,6 +974,7 @@ HUD/TXT_AUTO_TURBO_CHARGER_ON;Automatic control of the turbocharger: On;Automati
 HUD/TXT_AUTO_TURBO_CHARGER_OFF;Automatic control of the turbocharger: Off;Automatic control of the turbocharger: Off;same;;;
 HUD/TXT_TURBO_CHARGER_CONTROL_IS_NOW_AUTO;MANUAL control of the turbocharger is unavailable as AUTO mode is enabled;MANUAL control of the turbocharger is unavailable as AUTO mode is enabled;same;;;
 hotkeys/ID_RADIATOR_AUTO;Toggle Auto Radiator;Toggle Auto Radiator;same;;;
+hotkeys/ID_MIXTURE_AUTO;Toggle Auto Mixture;Toggle Auto Mixture;same;;;
 hotkeys/ID_SUPERCHARGER;Toggle Supercharger;Toggle Supercharger;same;;;
 hotkeys/ID_MPSTATSCREEN;Statistics;Statistics;same;;;
 hotkeys/ID_REPLAY_TOGGLE_SENSOR_VIEW;Sensor view;Sensor view;same;;;
@@ -1200,7 +1209,12 @@ hotkeys/ID_COMMON_TRACKER_HEADER;Tracker controls;Tracker controls;same;;;
 hotkeys/ID_COMMON_OPERATIONS_HEADER;Quick settings;Quick settings;same;;;
 hotkeys/ID_REPLAY_CONTROL_HEADER;Spectator Camera;Spectator Camera;same;;;
 hotkeys/ID_SUBMARINE_TORPEDO_COURSE_TOGGLE;Torpedo course correction;Torpedo course correction;same;;;
-CONTROLS_LANG_START;;;same;;;
+hotkeys/ID_EXPO_HEADER;Military Exhibition Center;Military Exhibition Center;same;;;
+hotkeys/ID_EXPO_ORDER;Order;Order;same;;;
+hotkeys/ID_EXPO_TOGGLE_CARD;Show/hide card;Show/hide card;same;;;
+hotkeys/ID_EXPO_ADD_TO_WISHLIST;Add to Wishlist;Add to Wishlist;same;;;
+hotkeys/ID_EXPO_TEST_FLIGHT;Test Drive;Test Drive;same;;;
+hotkeys/ID_EXPO_SHOW_INFO;Information;Information;same;;;
 hotkeys/ID_TRACKER_RESET_POSITION;Reset tracking position;Reset tracking position;same;;;
 hotkeys/ID_HELP;Help;Help;same;;;
 controls/assignedfastVoiceMessagesList;Fast radio messages;Fast radio messages;same;;;
@@ -1610,8 +1624,13 @@ controls/help/ship_torpedo_control;Torpedo launch;Torpedo launch;same;;;
 controls/help/ship_torpedo_trajectory;Released torpedoes go straight;Released torpedoes go straight;same;;;
 controls/help/ship_torpedo_hint;To hit a moving target, fire torpedoes ahead of the target;To hit a moving target, fire torpedoes ahead of the target;same;;;
 controls/help/ship_rocket_control;Missile launch;Missile launch;same;;;
-controls/help/ship_bombs_control;Drop depth charges or mines;Drop depth charges or mines;same;;;
-controls/help/ship_bombs_info;Depth charges fall where they were thrown and explode on a timer (set on the setup screen);Depth charges fall where they were thrown and explode on a timer (set on the setup screen);same;;;
+controls/help/ship/submarine_hunting;Hunting submarines;Hunting submarines;same;;;
+controls/help/ship/active_sonar;Active sonar;Active sonar;same;;;
+controls/help/ship/active_sonar_info;Shows where the submarine is, but the submarine can hear it.;Shows where the submarine is, but the submarine can hear it.;same;;;
+controls/help/ship/depth_charges;Depth charges;Depth charges;same;;;
+controls/help/ship/bomb_mortars;Depth charge projectors;Depth charge projectors;same;;;
+controls/help/ship/fuze_depth;Fuze depth;Fuze depth;same;;;
+controls/help/ship/depth_charges_info;Pass over the submarine and drop depth charges or fire a salvo from depth charge projectors. The fuze delay sets the depth: the deeper the submarine, the longer the delay.;Pass over the submarine and drop depth charges or fire a salvo from depth charge projectors. The fuze delay sets the depth: the deeper the submarine, the longer the delay.;same;;;
 controls/help/helicopter/movenent_hud_indicators;"Main rotor RPM <color=@badTextColor>(red - can't take off)</color>
 Main rotor collective pitch
 Hover mode
@@ -1662,24 +1681,27 @@ controls/help/submarine/sonar_active/zone;Zone in which the submarine can be det
 controls/help/submarine/acoustic_contermeasures_zone;Acoustic countermeasures zone in which the submarine is invisible to the enemies.;Acoustic contermeasures zone in which the submarine is invisible to the enemies.;trim;;;
 controls/help/submarine/emergency_surfacing;Emergency surfacing allows for a faster ascent but results in loss of control until resurfacing is complete.;Emergency surfacing allows for a faster ascent but results in loss of control until resurfacing is complete.;same;;;
 controls/help/submarine/launching_torpedos_depth;Launching torpedoes and laying mines are only available at a depth of up to 20m;Launching torpedoes and laying mines are only available at a depth of up to 20m;same;;;
-controls/help/submarine/torpedo_firing_calc;To calculate torpedo firing, locate the target through the periscope and lock onto it.;To calculate torpedo firing, locate the target through the periscope and lock onto it.;same;;;
-controls/help/submarine/wait_calc;Wait for the calculations to complete.;Wait for the calculations to complete.;same;;;
-controls/help/submarine/wait_firing_calc;Wait for the firing calculation to finish.;Wait for the firing calculation to finish.;same;;;
 controls/help/submarine/align_bearing;Align the specified bearing with the bearing on the scale at the top of the screen or use a standard torpedo sight beam;Align the specified bearing with the bearing on the scale at the top of the screen or use a standard torpedo sight beam;same;;;
-controls/help/submarine/approach_distance;"Approach the desired distance: if the distance exceeds the maximum, the indicator will be red; with a yellow indicator, you can fire, but with a higher chance of missing; green indication shows the best firing distance.";"Approach the desired distance: if the distance exceeds the maximum, the indicator will be red; with a yellow indicator, you can fire, but with a higher chance of missing; green indication shows the best firing distance.";same;;;
 controls/help/submarine/periscope_usage_depth;The periscope can only be used at a periscope depth of {meters} {meters=meter/meters}.;The periscope can only be used at a periscope depth of {meters} {meters=meter/meters}.;same;;;
 controls/help/submarine/modules_can_repair_on_surface;Some modules can only be repaired on the surface: ballast tanks, high-pressure air tanks.;Some modules can only be repaired on the surface: ballast tanks, high-pressure air tanks.;same;;;
-controls/help/submarine/urgently_surfacing_on_critical_damage;In critical situations at depth (fires, critical module damage), the submarine can surface urgently without player command.;In critical situations at depth (fires, critical module damage), the submarine can surface urgently without player command.;same;;;
+controls/help/submarine/modules_affect_diving;Damage to some modules affects the submarine's ability to dive and surface.;Damage to some modules affects the submarine's ability to dive and surface.;same;;;
 controls/help/submarine/depth_indicator;DEPTH INDICATOR;DEPTH INDICATOR;same;;;
-controls/help/submarine/depth_indicator_normal;<color=@white>NORMAL DEPTH</color>;<color=@white>NORMAL DEPTH</color>;same;;;
-controls/help/submarine/depth_indicator_warn;"<color=@yellow>DANGEROUS DEPTH</color>
-potential damage due to excessive pressure";"<color=@yellow>DANGEROUS DEPTH</color>
+controls/help/submarine/depth_indicator_normal;<color=#dddddd>NORMAL DEPTH</color>;<color=#dddddd>NORMAL DEPTH</color>;same;;;
+controls/help/submarine/depth_indicator_warn;"<color=#ff9900>DANGEROUS DEPTH</color>
+potential damage due to excessive pressure";"<color=#ff9900>DANGEROUS DEPTH</color>
 potential damage due to excessive pressure";same;;;
-controls/help/submarine/depth_indicator_critical;"<color=@red>CRITICAL DEPTH</color>
-hull collapse";"<color=@red>CRITICAL DEPTH</color>
+controls/help/submarine/depth_indicator_critical;"<color=#c91917>CRITICAL DEPTH</color>
+hull collapse";"<color=#c91917>CRITICAL DEPTH</color>
 hull collapse";same;;;
-controls/help/submarine/hud_attack_bearing;Attack bearing: <color=@red>335</color>;Attack bearing: <color=@red>335</color>;same;;;
-controls/help/submarine/hud_attack_distance;Distance: <color=@yellow>5500m</color>;Distance: <color=@yellow>5500m</color>;same;;;
+controls/help/submarine/hud_distance_value;2.34 km;2.34 km;same;;;
+controls/help/submarine/noise_speed;The higher the speed, the farther away the submarine can be heard. The noise zone is shown on the minimap. Reduce speed to slow ahead to evade enemy hydrophones.;The higher the speed, the farther away the submarine can be heard. The noise zone is shown on the minimap. Reduce speed to slow ahead to evade enemy hydrophones.;same;;;
+controls/help/submarine/thermocline;THERMOCLINE;THERMOCLINE;same;;;
+controls/help/submarine/thermocline_info;The thermocline is a water layer with a sharp change in temperature. It reflects sound: go below it to hide from ship sonars and hydrophones.;The thermocline is a water layer with a sharp change in temperature. It reflects sound: go below it to hide from ship sonars and hydrophones.;same;;;
+controls/help/submarine/enemy_sonar_info;"The ""Enemy sonar"" indicator means that you are being searched for. Change depth and course: depth charges explode at a set depth.";"The ""Enemy sonar"" indicator means that you are being searched for. Change depth and course: depth charges explode at a set depth.";same;;;
+controls/help/submarine/periscope_target_lock;Find a target through the periscope, aim the crosshair at it and lock on. Wait for the target identification and the firing calculation.;Find a target through the periscope, aim the crosshair at it and lock on. Wait for the target identification and the firing calculation.;same;;;
+controls/help/submarine/distance_indicator;<color=#d21414>Red</color> indicator — the target is too far. <color=#d27814>Orange</color> and <color=#d2d200>yellow</color> — you can fire, but a miss is likely. <color=#0aca0a>Green</color> — the best distance.;<color=#d21414>Red</color> indicator — the target is too far. <color=#d27814>Orange</color> and <color=#d2d200>yellow</color> — you can fire, but a miss is likely. <color=#0aca0a>Green</color> — the best distance.;same;;;
+controls/help/submarine/hydrophone_search;Underwater, find ships by the noise of their propellers.;Underwater, find ships by the noise of their propellers.;same;;;
+controls/help/submarine/hydrophone_target_data;Aim at the noise source and adjust the signal gain to get the target data for a torpedo attack without the periscope.;Aim at the noise source and adjust the signal gain to get the target data for a torpedo attack without the periscope.;same;;;
 controls/help/radar/display/b_scope;B-Scope display (azimuth / range);B-Scope display (azimuth / range);same;;;
 controls/help/radar/display/c_scope;C-Scope display (azimuth / elevation);C-Scope display (azimuth / elevation);same;;;
 controls/help/radar/display/rwr;Radar Warning Receiver (RWR);Radar Warning Receiver (RWR);same;;;
@@ -1858,6 +1880,8 @@ controls/no_atgm_guns;;No ATGM;nice;;;
 controls/no_atgm_left;Out of ATGM's;Out of ATGM's;same;;;
 controls/ID_PLANE_SWAP_GAMEPAD_STICKS_WITHOUT_MODIFIERS;Swap sticks for aircraft axes without modifiers;Swap sticks for aircraft axes without modifiers;same;;;
 controls/ID_PLANE_SWAP_GAMEPAD_STICKS;Swap sticks for all aircraft axes;Swap sticks for all aircraft axes;same;;;
+controls/ID_PLANE_CAMERA_CYCLE_SETTINGS;Camera cycle;Camera cycle;same;;;
+controls/ID_HELICOPTER_CAMERA_CYCLE_SETTINGS;Camera cycle;Camera cycle;same;;;
 controls/ID_HELICOPTER_SWAP_GAMEPAD_STICKS_WITHOUT_MODIFIERS;Swap sticks for helicopter axes without modifiers;Swap sticks for helicopter axes without modifiers;same;;;
 controls/ID_HELICOPTER_SWAP_GAMEPAD_STICKS;Swap sticks for all helicopter axes;Swap sticks for all helicopter axes;same;;;
 controls/ID_TANK_SWAP_GAMEPAD_STICKS_WITHOUT_MODIFIERS;Swap sticks for ground vehicle axes without modifiers;Swap sticks for ground vehicle axes without modifiers;same;;;
@@ -1964,6 +1988,7 @@ hotkeys/ID_WEAPON_LOCK_TANK;Weapon lock;Weapon lock;same;;;
 hotkeys/ID_WEAPON_LOCK_SHIP;Weapon lock;Weapon lock;same;;;
 hotkeys/ID_IR_PROJECTOR;IR spotlight;IR spotlight;same;;;
 hotkeys/ID_WEAPON_LEAD_TANK;Switch guidance method;Switch guidance method;same;;;
+hotkeys/ID_CYCLE_PURCHASED_VEHICLE_ACCESS;Change vehicle access mode;Change vehicle access mode;same;;;
 hotkeys/ID_THERMAL_WHITE_IS_HOT;Changing the color scheme of the thermal sight;Changing the color scheme of the thermal sight;same;;;
 hotkeys/ID_THERMAL_WHITE_IS_HOT_HELI;Changing the color scheme of the thermal sight;Changing the color scheme of the thermal sight;same;;;
 hotkeys/ID_MOUSE_AIM_OVERRIDE_ROLL_HELICOPTER;Manual roll control mode;Manual roll control mode;same;;;
@@ -2131,7 +2156,7 @@ TXT_MACH_NUMBER_BLOCKS_CHUTE;Chute blocked at high speed;Chute blocked at high s
 HUD/TXT_MACH_NUMBER_BLOCKS_VTOL;Thrust vector blocked at high speed;Thrust vector blocked at high speed;same;;;
 controls/machNumberBlocksAirbrake;What kind of idiot blocks airbrakes at high speed;Airbrake blocked at high speed;trim;;;
 controls/mach_number_blocks_bay_door;Bay door blocked at high speed;Bay door blocked at high speed;same;;;
-controls/machNumberBlocksSweep;Gaijoob can't model wing sweep hit boxes, Esports Ready;Wing sweep control is blocked at high speed;trim;;;
+controls/machNumberBlocksSweep;Can Gaijoob model wing sweep hit boxes? Esports Ready;Wing sweep control is blocked at high speed;trim;;;
 controls/help/aircraft/aam/base_info;Basic flight information and the status of the selected weapon;Basic flight information and the status of the selected weapon;same;;;
 controls/help/aircraft/aam/rls_info;Indication of target acquisition by radar and seeker of air-to-air missile weapons for a missile with IR and radial guidance system;Indication of target acquisition by radar and seeker of air-to-air missile weapons for a missile with IR and radial guidance system;same;;;
 controls/help/aircraft/aam/spo_info;Indication of operation of the radiation or missile launch warning system;Indication of operation of the radiation or missile launch warning system;same;;;
@@ -2182,3 +2207,10 @@ hotkeys/ID_TOGGLE_LOCK_SHELL_FPV_HELICOPTER;Change target in bomb/missile camera
 hotkeys/ID_TANK_FOOTBALL_HEADER;Tank Football;Tank Football;same;;;
 hotkeys/ID_TANK_FOOTBALL_SHOOT;Kick;Kick;same;;;
 hotkeys/ID_TANK_FOOTBALL_JUMP;Jump;Jump;same;;;
+hotkeys/ID_TOGGLE_MFD_WINDOW;Open/close MFD window;Open/close MFD window;same;;;
+hotkeys/ID_INC_MFD_BRIGHTNESS;Increase MFD brightness;Increase MFD brightness;same;;;
+hotkeys/ID_DEC_MFD_BRIGHTNESS;Decrease MFD brightness;Decrease MFD brightness;same;;;
+hotkeys/ID_INC_MFD_BRIGHTNESS_HELI;Increase MFD brightness;Increase MFD brightness;same;;;
+hotkeys/ID_DEC_MFD_BRIGHTNESS_HELI;Decrease MFD brightness;Decrease MFD brightness;same;;;
+hotkeys/ID_HYDROACOUSTICS_HEADER;Hydroacoustics;Hydroacoustics;same;;;
+hotkeys/ID_SUBMARINE_TOGGLE_GUNNERS;Toggle gunner targets;Toggle gunner targets;same;;;

@@ -444,6 +444,8 @@ event/cbt_human_combined_ab/name;Infantry Battles (Arcade Battles) — Europe;In
 event/cbt_human_combined_ab/desc;Join the testing of a new game mode that features infantry, ground vehicles and aircraft! And earn rewards.;Join the testing of a new game mode that features infantry, ground vehicles and aircraft! And earn rewards.;same;;;
 event/cbt_human_combined_rb_americas/name;Infantry Battles (Realistic Battles) — Americas;Infantry Battles (Realistic Battles) — Americas;same;;;
 event/cbt_human_combined_ab_americas/name;Infantry Battles (Arcade Battles) — Americas;Infantry Battles (Arcade Battles) — Americas;same;;;
+event/cbt_human_confrontation/name;Infantry Confrontation;Infantry Confrontation;same;;;
+event/cbt_human_confrontation/desc;«Infantry Confrontation» is a large-scale battle of infantry and ground vehicles on a big map, where the teams fight for control of 11 bases. The outcome is decided not only by assaults on the front line, but also in the rear: logistics, reconnaissance and sabotage.;«Infantry Confrontation» is a large-scale battle of infantry and ground vehicles on a big map, where the teams fight for control of 11 bases. The outcome is decided not only by assaults on the front line, but also in the rear: logistics, reconnaissance and sabotage.;same;;;
 league/groupStage;Group stage;Group stage;same;;;
 league/roundOf32;Round of 32;Round of 32;same;;;
 league/roundOf16;Round of 16;Round of 16;same;;;
