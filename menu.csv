@@ -2698,11 +2698,11 @@ A destroyed steam boiler, which is in operation, may explode. Disable the thrott
 
 You can control engine status with this icon:";"Provides ship's ability to move.
 Damaging or destroying several boiler rooms (engines) causes reduce of ship's maximum speed.
-Destroying all boiler rooms (engines) makes the ship unable to move. And can cause fire.
+Destroying all boiler rooms (engines) leaves the ship with only minimal speed and can cause a fire.
 
 A destroyed steam boiler, which is in operation, may explode. Disable the throttle if you notice a steam leak after the boiler is destroyed to prevent an explosion.
 
-You can control engine status with this icon:";same;;;
+You can control engine status with this icon:";nice;;;
 xray_ext_hint/transmission;"Provides the ship the ability to move.
 Damaging or destroying several transmissions causes the ship's maximum speed to decrease.
 
@@ -2711,9 +2711,9 @@ Destroying all transmissions makes the ship unable to move.
 You can check their status using this icon:";"Provides the ship the ability to move.
 Damaging or destroying several transmissions causes the ship's maximum speed to decrease.
 
-Destroying all transmissions makes the ship unable to move.
+Destroying all transmissions leaves the ship with only minimal speed.
 
-You can check their status using this icon:";same;;;
+You can check their status using this icon:";nice;;;
 xray_ext_hint/funnel;"Provides draft for boilers.
 
 Damaging the funnel causes the ship's maximum speed to decrease.
@@ -2859,9 +2859,9 @@ Destroying all shafts makes the ship unable to move.
 You can check shaft damage status by using this icon:";"Provides the ship the ability to move.
 Damaging or destroying several shafts causes the ship's maximum speed to decrease.
 
-Destroying all shafts makes the ship unable to move.
+Destroying all shafts leaves the ship with only minimal speed.
 
-You can check shaft damage status by using this icon:";same;;;
+You can check shaft damage status by using this icon:";nice;;;
 xray_ext_hint/ballast_tank;Filled with water to submerge and blown with air to surface.;Filled with water to submerge and blown with air to surface.;same;;;
 xray_ext_hint/air_tank;Hold compressed air used to blow the ballast tanks when surfacing.;Hold compressed air used to blow the ballast tanks when surfacing.;same;;;
 xray_ext_hint/battery;Power the electric motors while the submarine is submerged.;Power the electric motors while the submarine is submerged.;same;;;
@@ -4553,6 +4553,7 @@ workshop/wtcs_trophy_6;WTCS Esports Trophy VI;WTCS Esports Trophy VI;same;;;
 workshop/sky_odyssey;Sky Odyssey;Sky Odyssey;same;;;
 workshop/eagles_shadow;Eagle’s Shadow;Eagle’s Shadow;same;;;
 workshop/wtcs_trophy_7;WTCS Esports Trophy VII;WTCS Esports Trophy VII;same;;;
+workshop/spectre_35;Spectre 35;Spectre 35;same;;;
 workshop/dance_of_dragons;Dance of Dragons;Dance of Dragons;same;;;
 workshop/firebirds;Firebirds;Firebirds;same;;;
 workshop/storm_warning;Storm Warning;Storm Warning;same;;;
@@ -4906,6 +4907,7 @@ collection/winter_tales_2025;"""Winter Tales 2024-25"" decals";"""Winter Tales 2
 collection/pinup_zodiac;"""Zodiac"" Pinups";"""Zodiac"" Pin-ups";nice;;;
 collection/go_to_collection;Go to collection;Go to collection;same;;;
 collection/winter_concert_2026;"""Winter Concert 2025-26"" decals";"""Winter Concert 2025-26"" decals";same;;;
+collection/winter_movie_2027;"""New Year’s Action Movie 2026-27"" decals";"""New Year’s Action Movie 2026-27"" decals";same;;;
 collection/muertos_decal;"""Occultism"" decals";"""Occultism"" decals";same;;;
 trophy/collection_decoration_special_console_trophy;"Trophy ""Collection of decorations"" (Common)";"Trophy ""Collection of decorations"" (Common)";same;;;
 trophy/collection_decoration_weapon_console_trophy;"Trophy ""Collection of decorations"" (Weapon)";"Trophy ""Collection of decorations"" (Weapon)";same;;;
@@ -5280,6 +5282,10 @@ loading_bg/login_layer_germ_leopard_2a8;Leopard 2A8;Leopard 2A8;same;;;
 loading_bg/login_layer_f_15ex;F-15EX;F-15EX;same;;;
 loading_bg/login_layer_aw_249_pre_serie;AW249 Fenice;AW249 Fenice;same;;;
 loading_bg/login_layer_btr_90_2004;BTR-90;BTR-90;same;;;
+loading_bg/login_layer_f_35a;F-35A;F-35A;same;;;
+loading_bg/login_layer_su_35s;Su-35S;Su-35S;same;;;
+loading_bg/login_layer_j_35;J-35;J-35;same;;;
+loading_bg/login_layer_new_year_action_movie;New Year Action Movie;New Year Action Movie;same;;;
 event/chronicles;Chronicles of World War II;Chronicles of World War II;same;;;
 event/winter_holidays;Winter Holidays;Winter Holidays;same;;;
 event/good_old_summer;Good Old S.U.F.F.E.R.;Good Old S.U.M.M.E.R.;nice;;;
@@ -5364,6 +5370,7 @@ item/talisman_rank_5;Random Talisman (rank V);Random Talisman (rank V);same;;;
 item/talisman_rank_6;Random Talisman (rank VI);Random Talisman (rank VI);same;;;
 item/talisman_rank_7;Random Talisman (rank VII);Random Talisman (rank VII);same;;;
 item/talisman_rank_8;Random Talisman (rank VIII);Random Talisman (rank VIII);same;;;
+item/talisman_rank_9;Random Talisman (rank IX);Random Talisman (rank IX);same;;;
 item/tank_skin_trophy;Random camouflage (Tank);Random camouflage (Tank);same;;;
 item/tank_skin_trophy/shortTypeDesc;Upon purchase, it automatically adds a camouflage for a random purchased vehicle that matches the conditions of use.;Upon purchase, it automatically adds a camouflage for a random purchased vehicle that matches the conditions of use.;same;;;
 item/aircraft_skin_trophy;Random camouflage (Air vehicles);Random camouflage (Air vehicles);same;;;
@@ -5379,6 +5386,7 @@ item/prem_unit_rank_4;Random Premium Vehicle (rank IV);Random Premium Vehicle (r
 item/prem_unit_rank_5;Random Premium Vehicle (rank V);Random Premium Vehicle (rank V);same;;;
 item/prem_unit_rank_6;Random Premium Vehicle (rank VI);Random Premium Vehicle (rank VI);same;;;
 item/prem_unit_rank_7;Random Premium Vehicle (rank VII);Random Premium Vehicle (rank VII);same;;;
+item/prem_unit_rank_8;Random Premium Vehicle (rank VIII);Random Premium Vehicle (rank VIII);same;;;
 item/cardicon_tanker_us_trophy;"""US Tankers"" Profile Icons";"""US Tankers"" Profile Icons";same;;;
 item/cardicon_tanker_ger_trophy;"""German Tankers"" Profile Icons";"""German Tankers"" Profile Icons";same;;;
 item/cardicon_tanker_ussr_trophy;"""USSR Tankers"" Profile Icons";"""USSR Tankers"" Profile Icons";same;;;
@@ -5600,6 +5608,11 @@ Inside, you'll be able to:
 - Walk among military vehicles and examine their weapons up close.
 - Check out technical details and specifications of the exhibits.
 - Purchase vehicles to add to your hangar.";same;;;
+msg/suggestion_visit_showroom/low_quality;Vehicles are now shown with reduced textures. You can download high quality textures and restart the client, or visit the center in the current mode.;Vehicles are now shown with reduced textures. You can download high quality textures and restart the client, or visit the center in the current mode.;same;;;
+msg/suggestion_visit_showroom/low_quality_console;Vehicles are now shown with reduced textures. High quality textures will be available after the download is complete and the game is restarted.;Vehicles are now shown with reduced textures. High quality textures will be available after the download is complete and the game is restarted.;same;;;
+msg/suggestion_visit_showroom/noVrMode;"Visiting the Military Exhibition Center is not possible when the 'VR mode' option is enabled.
+Would you like to disable the 'VR mode' option?";"Visiting the Military Exhibition Center is not possible when the 'VR mode' option is enabled.
+Would you like to disable the 'VR mode' option?";same;;;
 mainmenu/btnHideCard;Hide card;Hide card;same;;;
 mainmenu/btnShowCard;Show card;Show card;same;;;
 wishlist/filter/researchableVehicle;Researchable;Researchable;same;;;
@@ -5750,6 +5763,7 @@ profile_header_leet_team/name;Team LEET 2026;Team LEET 2026;same;;;
 profile_header_mrcls_team/name;Team MRCLS 2026;Team MRCLS 2026;same;;;
 profile_header_fivesticks_team/name;Team FiveSticks 2026;Team FiveSticks 2026;same;;;
 profile_header_invictus_team_1/name;Team Invictus 2026;Team Invictus 2026;same;;;
+profile_header_new_year_2027/name;Carrier-based Santa;Carrier-based Santa;same;;;
 frame_simple_solid_grey/name;Simple solid, grey;Simple solid, grey;same;;;
 frame_simple_solid_orange/name;Simple solid, orange;Simple solid, orange;same;;;
 frame_simple_solid_red/name;Simple solid, red;Simple solid, red;same;;;
@@ -5822,6 +5836,8 @@ frame_mistel/name;Mistletoe;Mistletoe;same;;;
 frame_ghosts/name;Haunted lands;Haunted lands;same;;;
 frame_flame/name;Flame;Flame;same;;;
 anim_frame_twinkling_string_lights/name;Sparkling garland;Sparkling garland;same;;;
+frame_ski/name;Skis;Skis;same;;;
+frame_film_tape/name;Film Strip;Film Strip;same;;;
 showcase/choose_header_screen;Choose profile background;Choose profile background;same;;;
 stats/average_active_kills_by_deaths;Targets Destroyed / Deaths Ratio (players);Targets Destroyed / Deaths Ratio (players);same;;;
 stats/average_script_kills_by_deaths;Targets Destroyed / Deaths Ratio (AI);Targets Destroyed / Deaths Ratio (AI);same;;;
@@ -5995,11 +6011,7 @@ guiHints/headphonesSnapshotWide;"This mode is intended strictly for listening to
 In addition to toggling this mode on and off, you can also apply stereo widening to the game audio, while enhanced positioning remains enabled. Stereo widening can provide a more natural and detailed experience from game audio. Choose the preset that best suits your headphones and audio drivers.";"This mode is intended strictly for listening to the game with stereo headphones. Important sounds receive more precise horizontal and vertical positioning. These are sounds from ground vehicle engines, aircraft, all weapons, and some explosions. Please note that all third-party game audio enhancement drivers, such as Windows Sonic, Dolby Atmos, DTS Headphone:X, and any virtual 5.1/7.1 systems must be disabled.
 
 In addition to toggling this mode on and off, you can also apply stereo widening to the game audio, while enhanced positioning remains enabled. Stereo widening can provide a more natural and detailed experience from game audio. Choose the preset that best suits your headphones and audio drivers.";same;;;
-guiHints/headphonesSnapshotWideSoundModsWarning;"Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it.
-
-Please note that in infantry events, the Headphones sound mode is forced on for the duration of the infantry beta testing";"Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it.
-
-Please note that in infantry events, the Headphones sound mode is forced on for the duration of the infantry beta testing";same;;;
+guiHints/headphonesSnapshotWideSoundModsWarning;Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it;Please note, this mode is not compatible with sound mods. Enabling a sound mod will disable it;same;;;
 options/headphones_1;Panorama expansion 1;Panorama expansion 1;same;;;
 options/headphones_2;Panorama expansion 2;Panorama expansion 2;same;;;
 options/headphones_3;Panorama expansion 3;Panorama expansion 3;same;;;
@@ -6206,3 +6218,51 @@ The defense launches a series of counterattacks to retake the lost Strongpoints.
 The defense launches a series of counterattacks to retake the lost Strongpoints. They are given the same amount of time that the attackers spent on the entire first phase.";same;;;
 hints/inf_counterattack/attackers_victory_desc;Attack Victory: Hold at least one captured Strongpoint against an enemy counterattack.;Attack Victory: Hold at least one captured Strongpoint against an enemy counterattack.;same;;;
 hints/inf_counterattack/defense_victory_desc;Defense Victory: Prevent the enemy from capturing any Strongpoints, or recapture all Strongpoints lost in Phase 1.;Defense Victory: Prevent the enemy from capturing any Strongpoints, or recapture all Strongpoints lost in Phase 1.;same;;;
+hints/inf_confrontation/stage_header_desc;"CONFRONTATION:
+A battle for control of bases across a large map.";"CONFRONTATION:
+A battle for control of bases across a large map.";same;;;
+hints/inf_confrontation/stage_action_1_desc;"Capture enemy bases one by one up to their rear bases, and from there call in a strike on the enemy HQ (headquarters).
+A successful strike destroys the HQ and ends the mission.";"Capture enemy bases one by one up to their rear bases, and from there call in a strike on the enemy HQ (headquarters).
+A successful strike destroys the HQ and ends the mission.";same;;;
+hints/inf_confrontation/stage_action_2_desc;Maintain supply lines so that your bases generate supplies.;Maintain supply lines so that your bases generate supplies.;same;;;
+hints/inf_confrontation/stage_action_3_desc;Earn spawn points for your actions during the battle.;Earn spawn points for your actions during the battle.;same;;;
+hints/inf_confrontation/stage_note_1_desc;"Respawning costs spawn points and supplies. Spawn points are personal
+to each player, supplies are shared by the whole team.";"Respawning costs spawn points and supplies. Spawn points are personal
+to each player, supplies are shared by the whole team.";same;;;
+hints/inf_confrontation/stage_note_2_desc;"A base cut off from the HQ generates no supplies.
+Restore its link to the HQ to resume generation.";"A base cut off from the HQ generates no supplies.
+Restore its link to the HQ to resume generation.";same;;;
+hints/inf_confrontation/stage_note_3_desc;"If a base runs short of supplies for respawning, bring more in
+by truck from another base.
+The HQ is the best place to pick up from.";"If a base runs short of supplies for respawning, bring more in
+by truck from another base.
+The HQ is the best place to pick up from.";same;;;
+hints/inf_confrontation/stage_winner_desc;If neither team strikes the enemy HQ before the mission time runs out, the team that holds more settlements wins.;If neither team strikes the enemy HQ before the mission time runs out, the team that holds more settlements wins.;same;;;
+hints/inf_confrontation/stage_winner_note_2;Consistently capture enemy bases to get to the rear and strike at HQ.;Consistently capture enemy bases to get to the rear and strike at HQ.;same;;;
+hints/inf_confrontation/map_note_1;"Garrison positions at a
+strongpoint (G SP-1).";"Garrison positions at a
+strongpoint (G SP-1).";same;;;
+hints/inf_confrontation/map_note_2;"Settlement G divided
+into sectors.";"Settlement G divided
+into sectors.";same;;;
+hints/inf_confrontation/capzone_note_1;"Sector capture progress and infantry
+superiority in it.";"Sector capture progress and infantry
+superiority in it.";same;;;
+hints/inf_confrontation/capzone_note_2;"A sector can be captured only if it is
+adjacent to an allied sector or strongpoint.";"A sector can be captured only if it is
+adjacent to an allied sector or strongpoint.";same;;;
+hints/inf_confrontation/capzone_note_3;"Base = 2 strongpoints (SP)
++ 1 settlement.";"Base = 2 strongpoints (SP)
++ 1 settlement.";same;;;
+hints/inf_confrontation/vehicle_note_1;"To travel long distances, use the terminal to call in vehicles for spawn points.
+* SUV
+* Supply truck
+* APC - mobile spawn point
+Terminals are located in settlements, at the HQ, and inside strongpoint dugouts.";"To travel long distances, use the terminal to call in vehicles for spawn points.
+* SUV
+* Supply truck
+* APC - mobile spawn point
+Terminals are located in settlements, at the HQ, and inside strongpoint dugouts.";same;;;
+hints/inf_confrontation/vehicle_note_2;"Earn spawn points for your actions during the battle
+(combat, capturing bases, logistics).";"Earn spawn points for your actions during the battle
+(combat, capturing bases, logistics).";same;;;

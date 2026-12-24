@@ -2168,10 +2168,16 @@ Press {shortcut} to continue";same;;;
 hints/aircraft_asm_arh/select_radar_mode;"Switch the onboard radar to the 'TWS SEA'
 Press {shortcut} to change the radar mode";"Switch the onboard radar to the 'TWS SEA'
 Press {shortcut} to change the radar mode";same;;;
-hints/aircraft_asm_arh/select_radar_mode_aim;After switching the radar to 'TWS SEA' mode, aim at the target and keep it within the radar's field of view until the lock is complete;After switching the radar to 'TWS SEA' mode, aim at the target and keep it within the radar's field of view until the lock is complete;same;;;
+hints/aircraft_asm_arh/select_radar_mode_aim;After switching the radar to 'TWS SEA' mode, keep the target within the radar's field of view until the lock is complete;After switching the radar to 'TWS SEA' mode, keep the target within the radar's field of view until the lock is complete;same;;;
 hints/aircraft_asm_arh/select_radar_mode_change;"The current radar mode is shown at the top of the radar scope display. To use the missile, use the onboard radar to the 'Track-While-Scan Sea' mode - 'TWS SEA'
 Press {shortcut} to continue";"The current radar mode is shown at the top of the radar scope display. To use the missile, use the onboard radar to the 'Track-While-Scan Sea' mode - 'TWS SEA'
 Press {shortcut} to continue";same;;;
+hints/aircraft_asm_arh/switch_target;"Radar has detected the target, now you need to select it. Press {shortcut}
+You can activate cyclic switching of aircraft radar targets in the settings";"Radar has detected the target, now you need to select it. Press {shortcut}
+You can activate cyclic switching of aircraft radar targets in the settings";same;;;
+hints/aircraft_asm_arh/switch_target_mouse;"Radar has detected the target, now you need to select it. Press {shortcut} or select the target on the radar with the cursor {{ID_SHOW_MOUSE_CURSOR}}
+You can activate cyclic switching of aircraft radar targets in the settings";"Radar has detected the target, now you need to select it. Press {shortcut} or select the target on the radar with the cursor {{ID_SHOW_MOUSE_CURSOR}}
+You can activate cyclic switching of aircraft radar targets in the settings";same;;;
 hints/aircraft_asm_arh/radar_lock_done;"Radar contact with the target is stable - the radar in 'TWS SEA' mode is tracking the target. You can launch the missile
 Press {shortcut} to continue";"Radar contact with the target is stable - the radar in 'TWS SEA' mode is tracking the target. You can launch the missile
 Press {shortcut} to continue";same;;;
@@ -2197,7 +2203,7 @@ Press {shortcut} to change the radar mode";same;;;
 hints/aircraft_asm_search/spi_menu1;"Switch the onboard radar to the 'SRC SEA'
 Press {shortcut} to open the multi-function menu";"Switch the onboard radar to the 'SRC SEA'
 Press {shortcut} to open the multi-function menu";same;;;
-hints/aircraft_asm_search/select_radar_mode_aim;After switching the radar to the 'SRC SEA' mode, aim at the target and wait for the radar to detect it;After switching the radar to the 'SRC SEA' mode, aim at the target and wait for the radar to detect it;same;;;
+hints/aircraft_asm_search/select_radar_mode_aim;After switching the radar to the 'SRC SEA' mode, keep the target within the radar's field of view until the lock is complete;After switching the radar to the 'SRC SEA' mode, keep the target within the radar's field of view until the lock is complete;same;;;
 hints/aircraft_asm_search/select_radar_mode_change;"The current radar mode is shown at the top of the radar scope display. To use the missile, switch the onboard radar to the 'Sea Search' mode - 'SRC SEA'
 Press {shortcut} to continue";"The current radar mode is shown at the top of the radar scope display. To use the missile, switch the onboard radar to the 'Sea Search' mode - 'SRC SEA'
 Press {shortcut} to continue";same;;;

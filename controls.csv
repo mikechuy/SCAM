@@ -1789,11 +1789,13 @@ hotkeys/ID_SHIP_ACTION_BAR_ITEM_4;Select the fourth type of shells;Select the fo
 hotkeys/ID_SHIP_ACTION_BAR_ITEM_5;Artillery strike;Artillery strike;same;;;
 hotkeys/ID_SHIP_ACTION_BAR_ITEM_10;Towing cable;Towing cable;same;;;
 hotkeys/ID_SHIP_TORPEDO_SIGHT;Torpedo aiming;Torpedo aiming;same;;;
+hotkeys/ID_SHIP_CAMERA_FOLLOW_TORPEDO;Tracking Camera: Torpedo;Tracking Camera: Torpedo;same;;;
 hotkeys/ID_SHIP_TOGGLE_GUNNERS;Toggle gunner targets;Toggle gunner targets;same;;;
 hotkeys/ID_SHIP_SELECT_TARGET_AI_PRIM;Manual targeting of the primary caliber;Manual targeting of the primary calibre;nice;;;
 hotkeys/ID_SHIP_SELECT_TARGET_AI_SEC;Manual targeting of the secondary caliber;Manual targeting of the auxiliary calibre;nice;;;
 hotkeys/ID_SHIP_SELECT_TARGET_AI_MGUN;Manual targeting of the tertiary calibers;Manual targeting to the anti-aircraft calibre;nice;;;
 hotkeys/ID_SHIP_SWITCH_TRIGGER_GROUP;Weapon group switch;Weapon group switch;same;;;
+hotkeys/ID_SUBMARINE_SWITCH_TRIGGER_GROUP;Weapon group switch;Weapon group switch;same;;;
 hotkeys/ID_SHIP_COMBINE_PRI_SEC_TRIGGERS;Main and auxiliary caliber shooting with one button switch;Main and auxiliary caliber shooting with one button switch;same;;;
 controls/no_bay;;No bomb bay;nice;;;
 controls/open_bay_door;Opening bomb bay;Opening bomb bay;same;;;
@@ -2156,7 +2158,7 @@ TXT_MACH_NUMBER_BLOCKS_CHUTE;Chute blocked at high speed;Chute blocked at high s
 HUD/TXT_MACH_NUMBER_BLOCKS_VTOL;Thrust vector blocked at high speed;Thrust vector blocked at high speed;same;;;
 controls/machNumberBlocksAirbrake;What kind of idiot blocks airbrakes at high speed;Airbrake blocked at high speed;trim;;;
 controls/mach_number_blocks_bay_door;Bay door blocked at high speed;Bay door blocked at high speed;same;;;
-controls/machNumberBlocksSweep;Can Gaijoob model wing sweep hit boxes? Esports Ready;Wing sweep control is blocked at high speed;trim;;;
+controls/machNumberBlocksSweep;Slow down to change wing sweep;Wing sweep control is blocked at high speed;nice;;;
 controls/help/aircraft/aam/base_info;Basic flight information and the status of the selected weapon;Basic flight information and the status of the selected weapon;same;;;
 controls/help/aircraft/aam/rls_info;Indication of target acquisition by radar and seeker of air-to-air missile weapons for a missile with IR and radial guidance system;Indication of target acquisition by radar and seeker of air-to-air missile weapons for a missile with IR and radial guidance system;same;;;
 controls/help/aircraft/aam/spo_info;Indication of operation of the radiation or missile launch warning system;Indication of operation of the radiation or missile launch warning system;same;;;
@@ -2188,8 +2190,8 @@ hotkeys/ID_SHIP_DAMAGE_CONTROL_PRESET_1;Select Damage Control mode 1;Select Dama
 hotkeys/ID_SHIP_DAMAGE_CONTROL_PRESET_2;Select Damage Control mode 2;Select Damage Control mode 2;same;;;
 hotkeys/ID_SHIP_DAMAGE_CONTROL_PRESET_3;Select Damage Control mode 3;Select Damage Control mode 3;same;;;
 hotkeys/ID_SHIP_TORPEDO_COURSE_TOGGLE;Torpedo course mode toggle;Torpedo course mode toggle;same;;;
-hotkeys/ID_SHIP_BOMB_CYCLE_DEPTH;Increase depth charge fuze depth;Increase depth charge fuze depth;same;;;
-hotkeys/ID_SHIP_BOMB_CYCLE_DEPTH_BACK;Decrease depth charge fuze depth;Decrease depth charge fuze depth;same;;;
+hotkeys/ID_SHIP_BOMB_CYCLE_DEPTH;Decrease depth charge fuze depth;Decrease depth charge fuze depth;same;;;
+hotkeys/ID_SHIP_BOMB_CYCLE_DEPTH_BACK;Increase depth charge fuze depth;Increase depth charge fuze depth;same;;;
 hotkeys/ID_TOGGLE_AIR_RADAR_NCTR_NAVIGATION;Next target type filter;Next target type filter;same;;;
 hotkeys/ID_TOGGLE_AIR_RADAR_NCTR_NAVIGATION_HELICOPTER;Next target type filter;Next target type filter;same;;;
 hotkeys/ID_TOGGLE_AIR_RADAR_NCTR_APPLY;Enable/Disable target type filter;Enable/Disable target type filter;same;;;
@@ -2214,3 +2216,4 @@ hotkeys/ID_INC_MFD_BRIGHTNESS_HELI;Increase MFD brightness;Increase MFD brightne
 hotkeys/ID_DEC_MFD_BRIGHTNESS_HELI;Decrease MFD brightness;Decrease MFD brightness;same;;;
 hotkeys/ID_HYDROACOUSTICS_HEADER;Hydroacoustics;Hydroacoustics;same;;;
 hotkeys/ID_SUBMARINE_TOGGLE_GUNNERS;Toggle gunner targets;Toggle gunner targets;same;;;
+hotkeys/ID_SUBMARINE_CAMERA_FOLLOW_TORPEDO;Tracking Camera: Torpedo;Tracking Camera: Torpedo;same;;;
